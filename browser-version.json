@@ -1,0 +1,7 @@
+{
+  "versionCode": 15,
+  "versionName": "1.7.7",
+  "apkUrl": "https://github.com/f12553/adskip-updates/releases/download/browser-v1.7.7/browser.apk",
+  "sha256": "a69c134c8e94660f142a07b78e8dbe084a733a0e6ee2ca88866a1bcaf0a2e393",
+  "notes": "修吸顶悬浮点回正片/还原后被立刻再吸顶+占位丢失兜底+按钮防站点拦截"
+}
