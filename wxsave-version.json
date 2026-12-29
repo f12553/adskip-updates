@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/f12553/adskip-updates/releases/download/wxsave-v1.6/wxsave.apk","notes":"已备份按微信好友/群分类排列，按时间排序，可搜索筛选，未标记可手动改归属","sha256":"a6cffe8200db811aa042c03e60971bfa66a9fe81064394ba025451a2f98730af","versionCode":7,"versionName":"1.6"}
+{"apkUrl": "https://github.com/f12553/adskip-updates/releases/download/wxsave-v1.7/wxsave.apk", "notes": "修实时备份不触发：触发不丢、扫空重试、15分钟兜底、首页实时状态条", "sha256": "3f150948bb39476ed4fe904815d7574f5d0ee92d8e0e392c3cb0c4e3ce698966", "versionCode": 8, "versionName": "1.7"}
