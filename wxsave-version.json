@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/f12553/adskip-updates/releases/download/wxsave-v1.4/wxsave.apk",
-  "sha256": "8b08ee30e9a462254ac0aac9446d9421ac309d289aa0a38dfa456fbe801c9945",
-  "notes": "新增在线更新"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/f12553/adskip-updates/releases/download/wxsave-v1.5/wxsave.apk",
+  "sha256": "9a120d9451067c5156e438d8101b0c1a982155e8bacc7a23be89299382a739d0",
+  "notes": "实时备份+查看原图下载原图+修复备份为空"
 }
