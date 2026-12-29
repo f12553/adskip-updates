@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "3.0.2",
-  "apkUrl": "https://github.com/f12553/adskip-updates/releases/download/v3.0.2/adskip.apk",
-  "sha256": "8feacbb8e39b3faa8ecec4897dc0d88a2a09f52024d58b6b77f57601c15d91dc",
-  "notes": "多更新源+三订阅源去重互补"
+  "versionCode": 10,
+  "versionName": "3.1",
+  "apkUrl": "https://github.com/f12553/adskip-updates/releases/download/v3.1/adskip.apk",
+  "sha256": "f0dd49deac92aa2c55439407dd46f93ce02f6d06b0aec5bdee3f6547ce09cfdd",
+  "notes": "防误点熔断+误点拉黑+跳得更快+多源取最新"
 }
