@@ -1,1 +1,1 @@
-{"apkUrl": "https://github.com/f12553/adskip-updates/releases/download/wxsave-v1.7/wxsave.apk", "notes": "修实时备份不触发：触发不丢、扫空重试、15分钟兜底、首页实时状态条", "sha256": "3f150948bb39476ed4fe904815d7574f5d0ee92d8e0e392c3cb0c4e3ce698966", "versionCode": 8, "versionName": "1.7"}
+{"apkUrl": "https://github.com/f12553/adskip-updates/releases/download/wxsave-v1.8/wxsave.apk", "notes": "修静默保存不触发：被动事件不再重置空闲计时、聊天页/图片多特征识别、卡点诊断；删忽略电池优化敏感权限，无障碍只看微信", "sha256": "ee6f90379503005c27e5491e6efa824286e645d3098e4223a7fc05eae662428c", "versionCode": 9, "versionName": "1.8"}
