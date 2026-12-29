@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "config": {
+    "schema": 1,
+    "cornerX": 0.68,
+    "topY": 0.25,
+    "bottomY": 0.72,
+    "smallW": 0.30,
+    "smallH": 0.09,
+    "verySmallW": 0.22,
+    "verySmallH": 0.06,
+    "splashWindowMs": 12000,
+    "clickCooldownMs": 1200,
+    "sameButtonCooldownMs": 5000,
+    "recheckDelayMs": 700,
+    "maxWindowClicks": 2,
+    "unlabeledPillEnabled": true,
+    "extraHintWords": ["点击跳转详情", "跳转详情页面"],
+    "extraBlockWords": []
+  },
+  "rules": [
+    {"pkg": "*", "text": "跳过", "category": "开屏广告", "bottomCorner": true}
+  ]
+}
